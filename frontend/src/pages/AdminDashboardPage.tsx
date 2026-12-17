@@ -16,7 +16,8 @@ import {
   Tag,
   Upload,
 } from 'lucide-react';
-import { adminApi, DashboardMetrics } from '../services/api';
+import axios from 'axios';
+import { adminApi, DashboardMetrics, publicApi } from '../services/api';
 import { useApp } from '../context/AppContext';
 import {
   AvailabilityStatus,
@@ -92,7 +93,7 @@ export const AdminDashboardPage: React.FC = () => {
         adminApi.getCategories(),
         adminApi.getOffers(),
         adminApi.getEnquiries(),
-        fetch('/api/v1/public/settings').then((r) => r.json()),
+        publicApi.getSettings(),
       ]);
       setMetrics(m);
       setProducts(p);
@@ -101,9 +102,14 @@ export const AdminDashboardPage: React.FC = () => {
       setOffers(o);
       setEnquiries(e);
       setShopSettings(boot);
-    } catch {
-      localStorage.removeItem('mph_admin_token');
-      navigate('/admin');
+    } catch (err) {
+      const status = axios.isAxiosError(err) ? err.response?.status : undefined;
+      if (status === 401 || status === 403) {
+        localStorage.removeItem('mph_admin_token');
+        navigate('/admin');
+      } else {
+        setErrorMessage('Unable to load dashboard data from backend. Please retry in a few seconds.');
+      }
     }
   }, [navigate]);
 

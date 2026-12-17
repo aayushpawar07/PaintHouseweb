@@ -14,7 +14,7 @@ const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api/v1';
 
 export const apiClient = axios.create({
   baseURL: API_BASE,
-  timeout: 10000,
+  timeout: 30000,
 });
 
 apiClient.interceptors.request.use((config) => {
@@ -97,6 +97,11 @@ export const publicApi = {
 
   submitEnquiry: async (payload: EnquiryPayload) => {
     const res = await apiClient.post<Enquiry>('/public/enquiries', payload);
+    return res.data;
+  },
+
+  getSettings: async () => {
+    const res = await apiClient.get<ShopSettings>('/public/settings');
     return res.data;
   },
 };
