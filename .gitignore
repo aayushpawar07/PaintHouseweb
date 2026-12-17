@@ -1,0 +1,14 @@
+node_modules/
+frontend/node_modules/
+.netlify/
+frontend/.netlify/
+frontend/dist/
+backend/target/
+backend/data/
+backend/uploads/
+.env
+*.log
+.idea/
+.vscode/
+*.iml
+.DS_Store

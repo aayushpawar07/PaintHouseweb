@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+.netlify/
+frontend/dist/
+frontend/.vite/
+
+# Maven / Java
+backend/target/
+backend/data/
+backend/uploads/
+*.log
+
+# Env & IDE
+.env
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

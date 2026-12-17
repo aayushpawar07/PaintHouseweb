@@ -1,0 +1,238 @@
+{
+  "asian-paints-royale-luxury-emulsion": {
+    "status": "OK",
+    "saved": "/images/products/asian-paints-royale-luxury-emulsion.png",
+    "cands": 2
+  },
+  "asian-paints-royale-shyne-luxury-emulsion": {
+    "status": "OK",
+    "saved": "/images/products/asian-paints-royale-shyne-luxury-emulsion.png",
+    "cands": 2
+  },
+  "asian-paints-royale-matt": {
+    "status": "OK",
+    "saved": "/images/products/asian-paints-royale-matt.png",
+    "cands": 23
+  },
+  "asian-paints-royale-aspira": {
+    "status": "OK",
+    "saved": "/images/products/asian-paints-royale-aspira.png",
+    "cands": 20
+  },
+  "asian-paints-apcolite-premium-emulsion": {
+    "status": "OK",
+    "saved": "/images/products/asian-paints-apcolite-premium-emulsion.png",
+    "cands": 21
+  },
+  "asian-paints-tractor-emulsion": {
+    "status": "OK",
+    "saved": "/images/products/asian-paints-tractor-emulsion.png",
+    "cands": 2
+  },
+  "asian-paints-tractor-uno-acrylic-distemper": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "asian-paints-apex-ultima-protek": {
+    "status": "OK",
+    "saved": "/images/products/asian-paints-apex-ultima-protek.png",
+    "cands": 2
+  },
+  "asian-paints-apex-ultima": {
+    "status": "OK",
+    "saved": "/images/products/asian-paints-apex-ultima.png",
+    "cands": 23
+  },
+  "asian-paints-apex-weatherproof-exterior-emulsion": {
+    "status": "OK",
+    "saved": "/images/products/asian-paints-apex-weatherproof-exterior-emulsion.jpg",
+    "cands": 1
+  },
+  "asian-paints-ace-exterior-emulsion": {
+    "status": "OK",
+    "saved": "/images/products/asian-paints-ace-exterior-emulsion.png",
+    "cands": 23
+  },
+  "asian-paints-apcolite-premium-gloss-enamel": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "asian-paints-apcolite-advanced-2-pack-epoxy-finish": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "asian-paints-smartcare-damp-proof": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "asian-paints-smartcare-damp-proof-ultra": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "asian-paints-smartcare-damp-block-2k": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "asian-paints-smartcare-hydroloc": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "asian-paints-woodtech-touchwood": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "asian-paints-woodtech-melamyne": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "asian-paints-woodtech-pu": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "asian-paints-trucare-wall-putty": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "asian-paints-trucare-interior-wall-primer": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "asian-paints-trucare-exterior-wall-primer": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "asian-paints-trucare-red-oxide-metal-primer": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "berger-silk-glamor": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "berger-silk-breathe-easy": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "berger-easy-clean": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "berger-bison-emulsion": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "berger-weathercoat-long-life": {
+    "status": "OK",
+    "saved": "/images/products/berger-weathercoat-long-life.webp",
+    "cands": 1
+  },
+  "berger-weathercoat-anti-dustt": {
+    "status": "NO_IMG",
+    "saved": null,
+    "cands": 0
+  },
+  "berger-luxol-hi-gloss-enamel": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "berger-homeshield-waterproofing": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "nerolac-impressions-hd": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "nerolac-impressions-ultra-hd": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "nerolac-beauty-gold-washable": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "nerolac-beauty-smooth": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "nerolac-excel-total": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "nerolac-excel-mica-marble": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "nerolac-synthetic-enamel": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "dulux-velvet-touch": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "dulux-easyclean": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "dulux-superclean": {
+    "status": "OK",
+    "saved": "/images/products/dulux-superclean.png",
+    "cands": 5
+  },
+  "dulux-weathershield-max": {
+    "status": "OK",
+    "saved": "/images/products/dulux-weathershield-max.png",
+    "cands": 5
+  },
+  "dulux-weathershield-powerflexx": {
+    "status": "OK",
+    "saved": "/images/products/dulux-weathershield-powerflexx.png",
+    "cands": 5
+  },
+  "dulux-gloss-enamel": {
+    "status": "OK",
+    "saved": "/images/products/dulux-gloss-enamel.png",
+    "cands": 5
+  },
+  "indigo-interior-emulsion": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "indigo-exterior-laminate": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "indigo-polymer-putty": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "jsw-halo-majestic-interiors-silk": {
+    "status": "OK",
+    "saved": "/images/products/jsw-halo-majestic-interiors-silk.png",
+    "cands": 8
+  },
+  "jsw-pixa-elegant-interiors-silk": {
+    "status": "OK",
+    "saved": "/images/products/jsw-pixa-elegant-interiors-silk.png",
+    "cands": 8
+  },
+  "birla-white-wallcare-putty": {
+    "status": "OK",
+    "saved": "/images/products/birla-white-wallcare-putty.jpg",
+    "cands": 15
+  },
+  "jk-wallmaxx-white-cement-putty": {
+    "status": "OK",
+    "saved": "/images/products/jk-wallmaxx-white-cement-putty.webp",
+    "cands": 56
+  },
+  "dr-fixit-pidiproof-lw-plus": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  },
+  "dr-fixit-raincoat": {
+    "status": "ERR",
+    "err": "HTTP Error 404: Not Found"
+  }
+}
