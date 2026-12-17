@@ -41,7 +41,7 @@ export const translations = {
         'Interior & exterior wall paints, waterproofing, putty, primers, wood polish, brushes, and rollers.',
       featuredTitle: 'Popular Branded Paints',
       featuredSubtitle:
-        'Real paint ranges from Asian Paints, Berger, Nerolac, Dulux, Birla White & Dr. Fixit. Ask on WhatsApp for today’s rate.',
+        'Real paint ranges from Asian Paints, Berger Paints, Birla Opus Paints, Birla White & Dr. Fixit. Ask on WhatsApp for today’s rate.',
       brandsTitle: 'Explore Paint Brands',
       brandsSubtitle:
         'Choose your preferred paint brand. Contact Maa Paint House to confirm local stock and tinting shades.',
@@ -150,7 +150,7 @@ export const translations = {
         'अंदर का पेंट, बाहर का पेंट, वॉल पुट्टी, प्राइमर, सीपेज की दवा, लकड़ी की पॉलिश और ब्रश-रोलर।',
       featuredTitle: 'प्रमुख ब्रांडेड पेंट्स',
       featuredSubtitle:
-        'एशियन पेंट्स, बर्जर, नेरोलैक, डुलक्स, बिड़ला व्हाइट और डॉ. फिक्सिट के उत्पाद। आज के रेट के लिए व्हाट्सएप करें।',
+        'एशियन पेंट्स, बर्जर पेंट्स, बिड़ला ओपस पेंट्स, बिड़ला व्हाइट और डॉ. फिक्सिट के उत्पाद। आज के रेट के लिए व्हाट्सएप करें।',
       brandsTitle: 'पेंट ब्रांड चुनें',
       brandsSubtitle:
         'अपनी पसंद की कंपनी चुनें। दुकान में स्टॉक और शेड की जानकारी के लिए कॉल या व्हाट्सएप करें।',

@@ -32,8 +32,10 @@ class CatalogIntegrationTest {
     void publicCatalogueReturnsSeededAsianPaintsAndCategories() throws Exception {
         mockMvc.perform(get("/api/v1/public/brands"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$", hasSize(10)))
+                .andExpect(jsonPath("$", hasSize(7)))
                 .andExpect(jsonPath("$[0].name", is("Asian Paints")))
+                .andExpect(jsonPath("$[*].slug", hasItem("birla-opus-paints")))
+                .andExpect(jsonPath("$[*].slug", not(hasItem("dulux"))))
                 .andExpect(jsonPath("$[0].authorizedDealer", is(false)));
 
         mockMvc.perform(get("/api/v1/public/categories"))
@@ -96,7 +98,7 @@ class CatalogIntegrationTest {
         mockMvc.perform(get("/api/v1/admin/dashboard")
                         .header("Authorization", "Bearer " + token))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.totalProducts", is(74)))
+                .andExpect(jsonPath("$.totalProducts", is(73)))
                 .andExpect(jsonPath("$.totalEnquiries", greaterThanOrEqualTo(1)));
 
         // Admin updates enquiry status

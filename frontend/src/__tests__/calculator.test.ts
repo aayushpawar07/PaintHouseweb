@@ -15,12 +15,17 @@ describe('Maa Paint House storefront utilities & catalogue seed', () => {
   });
 
   it('contains verified branded products with unconfirmed stock default & no fabricated prices', () => {
-    expect(initialProducts.length).toBeGreaterThanOrEqual(50);
-    expect(initialBrands.length).toBe(10);
+    expect(initialProducts.length).toBe(73);
+    expect(initialBrands.length).toBe(7);
     expect(initialCategories.length).toBe(10);
 
     const asianPaints = initialProducts.filter((p) => p.brandSlug === 'asian-paints');
+    const bergerPaints = initialProducts.filter((p) => p.brandSlug === 'berger-paints');
+    const birlaOpus = initialProducts.filter((p) => p.brandSlug === 'birla-opus-paints');
     expect(asianPaints.length).toBeGreaterThanOrEqual(20);
+    expect(bergerPaints.length).toBeGreaterThanOrEqual(10);
+    expect(birlaOpus.length).toBe(17);
+    expect(initialBrands.some((b) => b.slug === 'dulux' || b.slug === 'kansai-nerolac')).toBe(false);
 
     // Ensure no fabricated prices or false authorized dealership claims by default
     for (const brand of initialBrands) {

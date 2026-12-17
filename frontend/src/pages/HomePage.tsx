@@ -28,7 +28,20 @@ import { buildWhatsAppUrl } from '../utils/whatsapp';
 export const HomePage: React.FC = () => {
   const { categories, products, brands, offers, settings, t, language } = useApp();
 
-  const featuredProducts = products.filter((p) => p.featured && p.active).slice(0, 8);
+  const featuredPool = products.filter((p) => p.featured && p.active);
+  const featuredProducts = [
+    ...featuredPool.filter((p) => p.brandSlug === 'asian-paints').slice(0, 3),
+    ...featuredPool.filter((p) => p.brandSlug === 'berger-paints').slice(0, 2),
+    ...featuredPool.filter((p) => p.brandSlug === 'birla-opus-paints').slice(0, 3),
+  ];
+  if (featuredProducts.length < 8) {
+    for (const item of featuredPool) {
+      if (!featuredProducts.some((p) => p.id === item.id)) {
+        featuredProducts.push(item);
+      }
+      if (featuredProducts.length >= 8) break;
+    }
+  }
   const dailyEssentials = products
     .filter(
       (p) =>
@@ -130,8 +143,8 @@ export const HomePage: React.FC = () => {
       title: language === 'hi' ? 'सभी बड़े ब्रांड एक जगह' : 'Top Brands Under One Roof',
       desc:
         language === 'hi'
-          ? 'एशियन पेंट्स, बर्जर, नेरोलैक, डुलक्स, बिड़ला व्हाइट और डॉ. फिक्सिट — बिछुआ में उपलब्ध।'
-          : 'Asian Paints, Berger, Nerolac, Dulux, Birla White, JK WallMaxX & Dr. Fixit products in one shop.',
+          ? 'एशियन पेंट्स, बर्जर पेंट्स, बिड़ला ओपस पेंट्स, बिड़ला व्हाइट और डॉ. फिक्सिट — बिछुआ में उपलब्ध।'
+          : 'Asian Paints, Berger Paints, Birla Opus Paints, Birla White, JK WallMaxX & Dr. Fixit in one shop.',
     },
     {
       icon: Palette,
@@ -324,7 +337,7 @@ export const HomePage: React.FC = () => {
           </Link>
         </div>
 
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {categories
             .filter((c) => c.active)
             .map((cat) => (
@@ -360,7 +373,7 @@ export const HomePage: React.FC = () => {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <span className="text-xs font-bold uppercase tracking-widest text-forest">
-                Asian Paints & Leading Brands
+                Asian Paints • Berger Paints • Birla Opus Paints
               </span>
               <h2 className="mt-1 font-display text-3xl font-bold text-forest sm:text-4xl">
                 {t.sections.featuredTitle}
@@ -406,7 +419,7 @@ export const HomePage: React.FC = () => {
           </Link>
         </div>
 
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {brands
             .filter((b) => b.active)
             .map((brand) => (

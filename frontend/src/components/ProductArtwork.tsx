@@ -5,10 +5,7 @@ import { PRODUCT_IMAGE_MAP } from '../data/productImageMap';
 const BRAND_ACCENTS: Record<string, { primary: string; accent: string; badge: string }> = {
   'asian-paints': { primary: '#431A80', accent: '#FCAF17', badge: 'AP' },
   'berger-paints': { primary: '#0E4C92', accent: '#E03C31', badge: 'BP' },
-  'kansai-nerolac': { primary: '#1E3A8A', accent: '#F59E0B', badge: 'KN' },
-  dulux: { primary: '#003876', accent: '#D4AF37', badge: 'DX' },
-  'indigo-paints': { primary: '#312E81', accent: '#EC4899', badge: 'IN' },
-  'jsw-paints': { primary: '#0F4C5C', accent: '#FCAF17', badge: 'JSW' },
+  'birla-opus-paints': { primary: '#B91C1C', accent: '#FCAF17', badge: 'BO' },
   'birla-white': { primary: '#1E5128', accent: '#D8A24A', badge: 'BW' },
   'jk-wallmaxx': { primary: '#991B1B', accent: '#FBBF24', badge: 'JK' },
   'dr-fixit': { primary: '#0369A1', accent: '#FACC15', badge: 'DF' },
